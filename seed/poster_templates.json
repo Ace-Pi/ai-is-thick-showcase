@@ -1,0 +1,35 @@
+[
+  {
+    "key": "statement",
+    "name": "Statement",
+    "layout_type": "statement",
+    "template_config_json": {
+      "description": "Large left-aligned statement with a robot in the lower-right corner.",
+      "accent": "#ff2d8d",
+      "background": "#0d0d0f"
+    },
+    "active": true
+  },
+  {
+    "key": "big-lesson",
+    "name": "Big Lesson",
+    "layout_type": "big_lesson",
+    "template_config_json": {
+      "description": "Lesson label, oversized headline, subheadline and centered robot.",
+      "accent": "#ff2d8d",
+      "background": "#0d0d0f"
+    },
+    "active": true
+  },
+  {
+    "key": "split-statement",
+    "name": "Split Statement",
+    "layout_type": "split_statement",
+    "template_config_json": {
+      "description": "Editorial split layout with headline on the left and robot on the right.",
+      "accent": "#ff2d8d",
+      "background": "#0d0d0f"
+    },
+    "active": true
+  }
+]

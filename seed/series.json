@@ -1,0 +1,23 @@
+{
+  "name": "AI Is Thick As Shit",
+  "season": 1,
+  "status": "planned",
+  "description": "Fictional demo examples for exploring the application. These are not personal experiences or measured results.",
+  "items": [
+    {
+      "position": 1,
+      "lesson_key": "demo-validate-inputs",
+      "working_title": "Validate inputs before generating"
+    },
+    {
+      "position": 2,
+      "lesson_key": "demo-review-drafts",
+      "working_title": "Review before approving"
+    },
+    {
+      "position": 3,
+      "lesson_key": "demo-reuse-exports",
+      "working_title": "Reuse the approved export"
+    }
+  ]
+}

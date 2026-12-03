@@ -1,0 +1,41 @@
+[
+  {
+    "key": "demo-validate-inputs",
+    "title": "Validate inputs before generating",
+    "category": "validation",
+    "project": "Fictional Demo Studio",
+    "summary": "Fictional example: a study-card generator rejects blank source notes before requesting a draft.",
+    "what_learned": "Check required inputs in application code before asking a model to write.",
+    "content_potential": "high",
+    "status": "unused",
+    "tags": [
+      "fictional-demo"
+    ]
+  },
+  {
+    "key": "demo-review-drafts",
+    "title": "Review before approving",
+    "category": "human-in-loop",
+    "project": "Fictional Demo Studio",
+    "summary": "Fictional example: a community newsletter keeps suggested copy in draft until a person reviews it.",
+    "what_learned": "Store drafts separately and make approval an explicit action.",
+    "content_potential": "high",
+    "status": "unused",
+    "tags": [
+      "fictional-demo"
+    ]
+  },
+  {
+    "key": "demo-reuse-exports",
+    "title": "Reuse the approved export",
+    "category": "versioning",
+    "project": "Fictional Demo Studio",
+    "summary": "Fictional example: an event-poster tool downloads the same approved image without asking AI to recreate it.",
+    "what_learned": "Tie exports to approved versions so downloading does not change the artwork.",
+    "content_potential": "high",
+    "status": "unused",
+    "tags": [
+      "fictional-demo"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {"task_type":"lesson_extractor","provider":"ollama","model":"qwen3.5:9b","temperature":0.2,"token_limit":1800,"timeout_seconds":60,"max_retries":1},
+  {"task_type":"content_strategist","provider":"ollama","model":"qwen3.8:27b","temperature":0.7,"token_limit":2200,"timeout_seconds":90,"max_retries":1},
+  {"task_type":"writer","provider":"ollama","model":"qwen3.8:27b","temperature":0.8,"token_limit":3000,"timeout_seconds":90,"max_retries":1},
+  {"task_type":"visual_director","provider":"ollama","model":"qwen3.5:9b","temperature":0.7,"token_limit":1600,"timeout_seconds":60,"max_retries":1},
+  {"task_type":"creative_motif_director","provider":"ollama","model":"qwen3.5:9b","temperature":0.8,"token_limit":2200,"timeout_seconds":90,"max_retries":1},
+  {"task_type":"creative_motif_developer","provider":"ollama","model":"qwen3.8:27b","temperature":0.5,"token_limit":8000,"timeout_seconds":120,"max_retries":1},
+  {"task_type":"creative_motif_reviewer","provider":"ollama","model":"qwen3.5:9b","temperature":0.1,"token_limit":1600,"timeout_seconds":90,"max_retries":0},
+  {"task_type":"experience_writer","provider":"ollama","model":"qwen3.8:27b","temperature":0.4,"token_limit":3000,"timeout_seconds":90,"max_retries":1},
+  {"task_type":"experience_carousel_planner","provider":"ollama","model":"qwen3.8:27b","temperature":0.4,"token_limit":6000,"timeout_seconds":120,"max_retries":1}
+]

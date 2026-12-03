@@ -1,0 +1,167 @@
+[
+  {
+    "key": "ai-is-thick-wordmark",
+    "name": "AI Is Thick wordmark",
+    "type": "poster",
+    "category": "brand",
+    "file_path": "assets/wordmark/wordmark.png",
+    "tags": [
+      "brand",
+      "wordmark",
+      "lockup"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "placement": "lower-left"
+    }
+  },
+  {
+    "key": "robot-front",
+    "name": "Robot \u00b7 front",
+    "type": "robot",
+    "category": "core",
+    "file_path": "assets/robot/core/robot-front.png",
+    "tags": [
+      "front",
+      "neutral",
+      "standing",
+      "core"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "front",
+      "facing": "front",
+      "interaction_roles": [
+        "present"
+      ],
+      "preferred_side": "center",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  },
+  {
+    "key": "robot-thinking",
+    "name": "Robot \u00b7 thinking",
+    "type": "robot",
+    "category": "core",
+    "file_path": "assets/robot/core/robot-thinking.png",
+    "tags": [
+      "thinking",
+      "idea",
+      "core"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "thinking",
+      "facing": "front",
+      "interaction_roles": [
+        "react",
+        "present"
+      ],
+      "preferred_side": "right",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  },
+  {
+    "key": "robot-smug",
+    "name": "Robot \u00b7 smug",
+    "type": "robot",
+    "category": "core",
+    "file_path": "assets/robot/core/robot-smug.png",
+    "tags": [
+      "smug",
+      "confident",
+      "core"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "smug",
+      "facing": "front",
+      "interaction_roles": [
+        "present",
+        "react"
+      ],
+      "preferred_side": "right",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  },
+  {
+    "key": "robot-confused",
+    "name": "Robot \u00b7 confused",
+    "type": "robot",
+    "category": "reactions",
+    "file_path": "assets/robot/reactions/robot-confused.png",
+    "tags": [
+      "confused",
+      "frustrated",
+      "reaction"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "confused",
+      "facing": "front",
+      "interaction_roles": [
+        "react"
+      ],
+      "preferred_side": "left",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  },
+  {
+    "key": "robot-happy",
+    "name": "Robot \u00b7 happy",
+    "type": "robot",
+    "category": "reactions",
+    "file_path": "assets/robot/core/robot-happy.png",
+    "tags": [
+      "happy",
+      "celebration",
+      "reaction"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "happy",
+      "facing": "front",
+      "interaction_roles": [
+        "celebrate",
+        "present"
+      ],
+      "preferred_side": "right",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  },
+  {
+    "key": "robot-facepalm",
+    "name": "Robot \u00b7 facepalm",
+    "type": "robot",
+    "category": "reactions",
+    "file_path": "assets/robot/reactions/robot-facepalm.png",
+    "tags": [
+      "facepalm",
+      "failure",
+      "reaction"
+    ],
+    "approved": true,
+    "metadata_json": {
+      "source": "bundled-showcase-asset",
+      "pose": "facepalm",
+      "facing": "front",
+      "interaction_roles": [
+        "react"
+      ],
+      "preferred_side": "left",
+      "allow_flip": true,
+      "anchor": "feet"
+    }
+  }
+]

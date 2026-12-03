@@ -1,0 +1,130 @@
+{
+  "fictional": true,
+  "generation": "Fixed responses; application approval and rendering services",
+  "caption": {
+    "hook": "Drafts need a review step.",
+    "personal_context": "Fictional demo: a community newsletter assistant.",
+    "what_happened": "A suggested event announcement is still a draft, even when it reads confidently.",
+    "what_changed": "The example workflow checks inputs, creates a version and asks a person to approve it.",
+    "takeaway": "Generate suggestions. Approve deliberately. Export the approved version.",
+    "body": "Fictional demo \u2014 not a personal case study. A community newsletter assistant drafts an event announcement. The application validates the inputs, stores a draft and requires a person to review it. Only the approved version is exported. AI suggests; the application owns state; a person approves."
+  },
+  "poster": {
+    "metaphor": "A draft passes through review before export.",
+    "headline": "AI CAN DRAFT. YOU DECIDE.",
+    "subheadline": "Review before export.",
+    "template_suggestion": "Big Lesson",
+    "desired_pose_tags": [
+      "thinking"
+    ],
+    "annotations": [
+      "Suggestions need review",
+      "Approval belongs to you"
+    ],
+    "footer": "FICTIONAL DEMO \u00b7 NEWSLETTER",
+    "motif": {
+      "kind": "agent_flow",
+      "title": "A reviewable workflow",
+      "nodes": [
+        {
+          "id": "draft",
+          "label": "Draft",
+          "role": "neutral"
+        },
+        {
+          "id": "review",
+          "label": "Review",
+          "role": "neutral"
+        },
+        {
+          "id": "export",
+          "label": "Export",
+          "role": "neutral"
+        }
+      ],
+      "edges": [
+        {
+          "source": "draft",
+          "target": "review"
+        },
+        {
+          "source": "review",
+          "target": "export"
+        }
+      ],
+      "accent_node": "review"
+    },
+    "robot_composition": {
+      "mode": "free",
+      "position_x": 80,
+      "position_y": 58,
+      "scale": 1.5
+    }
+  },
+  "carousel": {
+    "title": "Fictional demo: review before export",
+    "carousel_type": "story",
+    "slides": [
+      {
+        "headline": "AI CAN DRAFT. YOU DECIDE.",
+        "body": "A fictional community newsletter shows why a fluent draft still needs a review step.",
+        "annotation": "Fictional demo \u00b7 not a personal case study",
+        "slide_role": "hook",
+        "visual_type": "statement",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      },
+      {
+        "headline": "START WITH A SMALL JOB",
+        "body": "An event announcement needs a date, a venue and a short description. The assistant suggests the wording.",
+        "annotation": "Give the model a bounded task",
+        "slide_role": "context",
+        "visual_type": "statement",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      },
+      {
+        "headline": "A DRAFT IS NOT APPROVAL",
+        "body": "Before: the first suggestion looks ready.\nAfter: a person checks the details before approving a version.",
+        "annotation": "Confidence is not a checked fact",
+        "slide_role": "failure",
+        "visual_type": "comparison",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      },
+      {
+        "headline": "BUILD THE REVIEW INTO THE FLOW",
+        "body": "1. Validate the required inputs.\n2. Save a draft version.\n3. Review the wording and facts.\n4. Export the approved version.",
+        "annotation": "The application owns each step",
+        "slide_role": "fix",
+        "visual_type": "process",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      },
+      {
+        "headline": "KEEP THE APPROVED VERSION",
+        "body": "Changes create a new draft. Downloading the approved artwork reuses the saved export instead of asking AI to recreate it.",
+        "annotation": "Repeat downloads should be predictable",
+        "slide_role": "result",
+        "visual_type": "statement",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      },
+      {
+        "headline": "AUTOMATE THE REPETITION. KEEP THE JUDGMENT.",
+        "body": "Let AI suggest the words. Let software manage the workflow. Let a person decide what is ready.",
+        "annotation": "Fictional example \u00b7 real application exports",
+        "slide_role": "takeaway",
+        "visual_type": "takeaway",
+        "desired_pose_tags": [
+          "thinking"
+        ]
+      }
+    ]
+  }
+}

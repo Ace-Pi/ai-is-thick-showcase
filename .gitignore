@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+renderer/out/
+coverage/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data: ignore everything except explicitly reviewed bundled assets
+data/*
+!data/.gitkeep
+!data/assets/
+*.db
+*.db-*
+*.sqlite*
+data/*.db
+data/*.sqlite*
+data/generated/
+data/exports/
+data/imports/
+data/motif_generations/
+
+# Local assets that may be large/private
+# Curated small assets can be explicitly force-added later if desired.
+data/assets/*
+!data/assets/robot/
+data/assets/robot/*
+!data/assets/robot/core/
+!data/assets/robot/reactions/
+data/assets/robot/core/*
+data/assets/robot/reactions/*
+!data/assets/wordmark/
+data/assets/wordmark/*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# TypeScript incremental/compiler output
+*.tsbuildinfo
+
+# Reviewed bundled demo assets
+!data/assets/wordmark/wordmark.png
+!data/assets/robot/core/robot-front.png
+!data/assets/robot/core/robot-thinking.png
+!data/assets/robot/core/robot-smug.png
+!data/assets/robot/reactions/robot-confused.png
+!data/assets/robot/core/robot-happy.png
+!data/assets/robot/reactions/robot-facepalm.png
+# Local agent instructions and internal working notes
+AGENTS.md
+CLAUDE.md
+CONTEXT.md
+REFERENCES.md
+SPEC.md
+M7_IMPLEMENTATION_MAP.md

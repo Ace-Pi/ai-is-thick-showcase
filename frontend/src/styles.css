@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  background: #0d0d0f;
+  color: #f3eadb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 80% 0%, rgb(87 217 255 / 0.07), transparent 28rem),
+    #0d0d0f;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border-radius: 8px;
+}
+
+/* App chrome is deliberately softer than the hard-edged poster artwork. */
+.border {
+  border-radius: 12px;
+}
+
+button.border,
+button.bg-acid,
+button.bg-electric {
+  border-radius: 8px;
+}
+
+textarea,
+select,
+input {
+  transition: border-color 140ms ease, background-color 140ms ease, box-shadow 140ms ease;
+}
+
+/*
+ * Native select menus are drawn by the browser, but colour-scheme plus option
+ * colours gives Chromium/Linux a dark menu instead of the light system list.
+ * Keep the active row in the product's cyan rather than the OS blue.
+ */
+select {
+  color-scheme: dark;
+  background-color: #121418;
+  color: #f3eadb;
+}
+
+select:focus {
+  border-color: #57d9ff;
+  box-shadow: 0 0 0 1px rgb(87 217 255 / 0.25);
+}
+
+select option {
+  background-color: #121418;
+  color: #f3eadb;
+}
+
+select option:checked,
+select option:hover {
+  background-color: #17313a;
+  color: #f3eadb;
+}

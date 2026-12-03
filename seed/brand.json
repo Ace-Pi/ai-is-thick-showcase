@@ -1,0 +1,39 @@
+{
+  "series_name": "AI Is Thick As Shit",
+  "thesis": "AI is powerful. AI is unreliable. Engineer the environment around it.",
+  "tone": [
+    "direct",
+    "practical",
+    "technically grounded",
+    "pro-AI"
+  ],
+  "avoid": [
+    "generic LinkedIn motivational language",
+    "AI hype",
+    "corporate filler",
+    "fake certainty",
+    "invented personal experience"
+  ],
+  "must": [
+    "teach one clear lesson",
+    "use real evidence where available",
+    "explain the practical fix",
+    "remain pro-AI",
+    "label fictional demo content clearly",
+    "label fictional demo content clearly"
+  ],
+  "visual": {
+    "background": "black/dark grungy poster",
+    "primary_text": "cream/off-white",
+    "accent": "hot pink",
+    "robot_light": "electric blue",
+    "robot": "playful glossy white/silver rounded robot with black face display",
+    "annotations": "handwritten doodles and short notes"
+  },
+  "poster_sizes": [
+    "1080x1350",
+    "1080x1080"
+  ],
+  "human_approval_required": true,
+  "automatic_publishing": false
+}
